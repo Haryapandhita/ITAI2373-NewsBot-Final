@@ -382,5 +382,5 @@ multilingual knowledge distillation. *EMNLP*. · Lewis, M. et al. (2020). BART. 
 (2020). OPUS-MT. *EAMT*. · Popović, M. (2015). chrF. *WMT*. · Lin, C.-Y. (2004). ROUGE. · Honnibal, M. et al. spaCy. ·
 Pedregosa, F. et al. (2011). scikit-learn. *JMLR*. · Hagberg, A. et al. (2008). NetworkX.
 
-*AI assistance: an AI assistant (Claude, Anthropic) was used for drafting code and documentation and for debugging,
-as allowed by the course; see `docs/individual_contributions.md`.*
+*AI assistance: an AI assistant (Claude, Anthropic) drafted most of the code and documentation under the author's
+direction, as allowed by the course; the author ran, tested and verified the system. See `docs/individual_contributions.md`.*

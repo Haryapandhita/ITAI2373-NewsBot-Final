@@ -1,7 +1,9 @@
 # Individual Contributions
 
 **Team:** Solo (individual project – no other members were available in the class)
-**Member:** Mourinho Hernanto – responsible for **every** module, document and the presentation.
+**Member:** Mourinho Hernanto – responsible for the whole project (with AI assistance, see below).
+
+The table lists what the project contains; it was built by me with an AI assistant drafting most code and text (see the last section).
 
 | Area | Contribution |
 |---|---|
@@ -16,8 +18,10 @@
 
 ## Use of AI assistance
 
-As permitted by the course, I used an AI assistant (Claude, Anthropic) as a pair-programming and writing aid:
-discussing architecture options, generating first drafts of code and documentation, debugging, and suggesting
-evaluation designs. I reviewed, ran and tested all code, made the design decisions (datasets, models, what to
-evaluate and how), and verified every reported number by running `scripts/run_experiments.py`. External
-libraries, models and datasets are credited in the README *References* section.
+As permitted by the course, I used an AI assistant (Claude, Anthropic) extensively for the final project. Claude
+drafted most of the code and documentation (the `src/` modules, notebooks, tests, technical documentation, executive
+summary). I directed the work: I supplied the assignment instructions, my midterm repository and course materials, made
+the scope decisions, ran and tested the system on my own machine and in Google Colab, reported errors so they could be
+fixed, checked the outputs, and published the repository. I also had the system explained to me step by step so I can
+present and defend it. Every reported number was produced by running `scripts/run_experiments.py`. External libraries,
+models and datasets are credited in the README *References* section.

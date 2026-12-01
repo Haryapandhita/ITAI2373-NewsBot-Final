@@ -132,9 +132,9 @@ ITAI2373-NewsBot-Final/
 
 ## 🙋 My contributions
 
-Solo project – I designed and implemented every module, the experiments, documentation and presentation. Details:
-[`docs/individual_contributions.md`](docs/individual_contributions.md). AI assistance (Claude, Anthropic) was used for
-drafting code/documentation and debugging, as allowed by the course; all results were produced by running the code.
+Solo project. I directed the project, ran and tested it locally and in Google Colab, and prepared the presentation;
+an AI assistant (Claude, Anthropic) drafted most of the code and documentation, as allowed by the course. All results
+were produced by running the code. Details: [`docs/individual_contributions.md`](docs/individual_contributions.md).
 
 ## 👤 About the author
 
