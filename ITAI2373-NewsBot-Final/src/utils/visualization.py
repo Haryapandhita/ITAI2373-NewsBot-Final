@@ -78,14 +78,19 @@ def timeline(df: pd.DataFrame, x: str, y: str, group: Optional[str], title: str,
              path: Optional[Path] = None, anomalies: Optional[pd.DataFrame] = None):
     """Line chart over periods, one line per group, anomalies circled."""
     fig, ax = plt.subplots(figsize=(9, 4.2))
+    # one shared, sorted x axis so lines never jump back in time
+    periods = sorted(df[x].astype(str).unique())
+    pos = {p: i for i, p in enumerate(periods)}
     groups = df.groupby(group) if group else [("all", df)]
     for i, (name, g) in enumerate(groups):
-        g = g.sort_values(x)
-        ax.plot(g[x], g[y], marker="o", label=str(name),
+        g = g.assign(_x=g[x].astype(str).map(pos)).sort_values("_x")
+        ax.plot(g["_x"], g[y], marker="o", label=str(name),
                 color=CATEGORY_COLORS.get(str(name), PALETTE[i % len(PALETTE)]))
     if anomalies is not None and not anomalies.empty:
         a = anomalies[anomalies["anomaly"]]
-        ax.scatter(a[x], a[y], s=160, facecolors="none", edgecolors="black", linewidths=1.5, label="anomaly", zorder=5)
+        ax.scatter(a[x].astype(str).map(pos), a[y], s=160, facecolors="none", edgecolors="black", linewidths=1.5,
+                   label="anomaly", zorder=5)
+    ax.set_xticks(range(len(periods)), periods)
     ax.axhline(0, color="grey", lw=0.8, ls="--")
     ax.set_title(title)
     ax.set_ylabel(ylabel)
